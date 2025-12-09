@@ -1,16 +1,54 @@
-# React + Vite
+<div style="font-family: Arial, sans-serif; line-height: 1.6;">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+  <h1>🐾 <strong>Paws Lover – Pet Adoption Website</strong></h1>
 
-Currently, two official plugins are available:
+  <p>
+    A modern, responsive, and user-friendly pet adoption platform built with 
+    <strong>React, Tailwind CSS & Vite</strong>.
+  </p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+  <p>
+    🔗 <strong>Live Demo:</strong> 
+    <a href="https://paws-lover.vercel.app/" target="_blank">https://paws-lover.vercel.app/</a>
+  </p>
 
-## React Compiler
+  <h2>🚀 About the Project</h2>
+  <p>
+    <strong>Paws Lover</strong> is a beautifully designed pet adoption website created to help
+    users browse pets available for adoption and learn about their details such as age, breed,
+    temperament, health, requirements, adoption fees, and more.
+  </p>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+  <p>
+    The design is simple, modern, and made for maximum UI satisfaction. This project is perfect
+    for beginners exploring React + Tailwind or anyone building a real-world UI project.
+  </p>
 
-## Expanding the ESLint configuration
+  <h2>✨ Features</h2>
+  <ul>
+    <li>✔ Fully responsive modern UI</li>
+    <li>✔ Browse pets with images, details & categories</li>
+    <li>✔ Pet adoption fee structure</li>
+    <li>✔ Smooth animations & elegant layout</li>
+    <li>✔ React components for easy scalability</li>
+    <li>✔ Tailwind CSS for fast styling</li>
+    <li>✔ Deployed on Vercel</li>
+    <li>✔ Clean folder structure</li>
+  </ul>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+  <h2>🛠 Tech Stack</h2>
+
+  <h3>Frontend</h3>
+  <ul>
+    <li>React (Vite)</li>
+    <li>Tailwind CSS</li>
+    <li>Lucide Icons</li>
+    <li>JavaScript (ES6+)</li>
+  </ul>
+
+  <h3>Deployment</h3>
+  <ul>
+    <li>Vercel</li>
+  </ul>
+
+</div>
